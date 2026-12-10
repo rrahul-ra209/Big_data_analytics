@@ -1,0 +1,13 @@
+Measure,Value
+Test,Median-centred Levene's Test
+Test Statistic,21.760081980972853
+Degrees of Freedom Between,1
+Degrees of Freedom Within,3491
+P-value,3.20551027161206e-06
+Significance Level,0.05
+Period 1 Variance,5.339543482407544
+Period 2 Variance,8.383898704245464
+Variance Ratio,1.570152716588657
+Volatility Change (%),25.305734768551474
+Decision,Reject H0
+Conclusion,There is evidence of a difference in daily return variance between periods.
